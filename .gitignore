@@ -1,6 +1,9 @@
 wandb/
 train_logs/
 slurms/
+features/
+outputs/
+pretrain_weights/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
